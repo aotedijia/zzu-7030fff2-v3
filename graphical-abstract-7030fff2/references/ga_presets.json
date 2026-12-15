@@ -1,0 +1,144 @@
+{
+  "schema_version": "1.0.0",
+  "journal_presets": {
+    "elsevier_ga": {
+      "label": "Elsevier Graphical Abstract (132 x 53 mm min / 16:9 wide)",
+      "width_mm": 180.0,
+      "max_height_mm": 135.0,
+      "min_dpi": 300,
+      "min_font_pt": 6.0,
+      "min_stroke_pt": 0.35,
+      "font_stack": ["Arial", "Helvetica", "Liberation Sans", "DejaVu Sans", "Noto Sans CJK SC", "sans-serif"]
+    },
+    "acs_toc": {
+      "label": "ACS TOC / Graphical Abstract (82.5 x 44.5 mm scaled 2x print)",
+      "width_mm": 165.0,
+      "max_height_mm": 95.0,
+      "min_dpi": 300,
+      "min_font_pt": 5.5,
+      "min_stroke_pt": 0.35,
+      "font_stack": ["Arial", "Helvetica", "Liberation Sans", "DejaVu Sans", "Noto Sans CJK SC", "sans-serif"]
+    },
+    "cell_ga": {
+      "label": "Cell Press Graphical Abstract (1200 x 1200 px / 150 x 150 mm)",
+      "width_mm": 150.0,
+      "max_height_mm": 155.0,
+      "min_dpi": 300,
+      "min_font_pt": 6.0,
+      "min_stroke_pt": 0.35,
+      "font_stack": ["Arial", "Helvetica", "Liberation Sans", "DejaVu Sans", "Noto Sans CJK SC", "sans-serif"]
+    },
+    "nature_double": {
+      "label": "Nature Double Column (183 mm)",
+      "width_mm": 183.0,
+      "max_height_mm": 247.0,
+      "min_dpi": 300,
+      "min_font_pt": 5.0,
+      "min_stroke_pt": 0.25,
+      "font_stack": ["Arial", "Helvetica", "Liberation Sans", "DejaVu Sans", "Noto Sans CJK SC", "sans-serif"]
+    },
+    "nature_single": {
+      "label": "Nature Single Column (89 mm)",
+      "width_mm": 89.0,
+      "max_height_mm": 247.0,
+      "min_dpi": 300,
+      "min_font_pt": 5.0,
+      "min_stroke_pt": 0.25,
+      "font_stack": ["Arial", "Helvetica", "Liberation Sans", "DejaVu Sans", "Noto Sans CJK SC", "sans-serif"]
+    },
+    "nature_onehalf": {
+      "label": "Nature 1.5 Column (120 mm)",
+      "width_mm": 120.0,
+      "max_height_mm": 247.0,
+      "min_dpi": 300,
+      "min_font_pt": 5.0,
+      "min_stroke_pt": 0.25,
+      "font_stack": ["Arial", "Helvetica", "Liberation Sans", "DejaVu Sans", "Noto Sans CJK SC", "sans-serif"]
+    },
+    "science_double": {
+      "label": "Science Double Column (178 mm)",
+      "width_mm": 178.0,
+      "max_height_mm": 230.0,
+      "min_dpi": 300,
+      "min_font_pt": 5.5,
+      "min_stroke_pt": 0.3,
+      "font_stack": ["Helvetica", "Arial", "Liberation Sans", "DejaVu Sans", "Noto Sans CJK SC", "sans-serif"]
+    },
+    "slide_16x9": {
+      "label": "Academic Presentation 16:9 (254 x 142.9 mm)",
+      "width_mm": 254.0,
+      "max_height_mm": 143.0,
+      "min_dpi": 200,
+      "min_font_pt": 8.0,
+      "min_stroke_pt": 0.5,
+      "font_stack": ["Arial", "Helvetica", "Liberation Sans", "DejaVu Sans", "Noto Sans CJK SC", "sans-serif"]
+    }
+  },
+  "palettes": {
+    "okabe_ito_grayscale_safe": {
+      "blue": "#0072B2",
+      "vermilion": "#D55E00",
+      "bluish_green": "#009E73",
+      "orange": "#E69F00",
+      "sky_blue": "#56B4E9",
+      "reddish_purple": "#CC79A7",
+      "slate": "#334155",
+      "charcoal": "#0F172A"
+    }
+  },
+  "panel_themes": {
+    "problem": {"fill": "#FFF7ED", "stroke": "#D55E00", "header_bg": "#FFEDD5", "text": "#9A3412", "badge": "1"},
+    "method": {"fill": "#F0F9FF", "stroke": "#0072B2", "header_bg": "#E0F2FE", "text": "#075985", "badge": "2"},
+    "results": {"fill": "#ECFDF5", "stroke": "#009E73", "header_bg": "#D1FAE5", "text": "#065F46", "badge": "3"},
+    "conclusion": {"fill": "#F5F3FF", "stroke": "#6D28D9", "header_bg": "#EDE9FE", "text": "#4C1D95", "badge": "4"},
+    "mechanism": {"fill": "#F0F9FF", "stroke": "#0284C7", "header_bg": "#E0F2FE", "text": "#0C4A6E", "badge": "M"},
+    "extracellular": {"fill": "#F0F9FF", "stroke": "#0284C7", "header_bg": "#E0F2FE", "text": "#0C4A6E", "badge": "E"},
+    "membrane": {"fill": "#FEFCE8", "stroke": "#CA8A04", "header_bg": "#FEF9C3", "text": "#713F12", "badge": "PM"},
+    "cytoplasm": {"fill": "#F8FAFC", "stroke": "#64748B", "header_bg": "#E2E8F0", "text": "#1E293B", "badge": "C"},
+    "nucleus": {"fill": "#F5F3FF", "stroke": "#7C3AED", "header_bg": "#EDE9FE", "text": "#4C1D95", "badge": "N"},
+    "material": {"fill": "#F0FDF4", "stroke": "#15803D", "header_bg": "#DCFCE7", "text": "#14532D", "badge": "S"},
+    "device": {"fill": "#F1F5F9", "stroke": "#334155", "header_bg": "#E2E8F0", "text": "#0F172A", "badge": "D"},
+    "default": {"fill": "#F8FAFC", "stroke": "#64748B", "header_bg": "#E2E8F0", "text": "#1E293B", "badge": ""}
+  },
+  "entity_styles": {
+    "molecule": {"shape": "pill", "fill": "#E0F2FE", "stroke": "#0072B2", "text": "#0F172A"},
+    "ligand": {"shape": "pill", "fill": "#FEF3C7", "stroke": "#D97706", "text": "#0F172A"},
+    "protein": {"shape": "rounded_rect", "fill": "#E8F4FD", "stroke": "#0072B2", "text": "#0F172A"},
+    "kinase": {"shape": "hexagon", "fill": "#EDE9FE", "stroke": "#6D28D9", "text": "#0F172A"},
+    "receptor": {"shape": "receptor", "fill": "#FFEDD5", "stroke": "#D55E00", "text": "#0F172A"},
+    "gene": {"shape": "gene", "fill": "#F3E8FF", "stroke": "#7C3AED", "text": "#0F172A"},
+    "cell": {"shape": "ellipse", "fill": "#ECFDF5", "stroke": "#009E73", "text": "#0F172A"},
+    "tissue": {"shape": "double_rect", "fill": "#FEF2F2", "stroke": "#D55E00", "text": "#0F172A"},
+    "material": {"shape": "hexagon", "fill": "#E0F2FE", "stroke": "#0284C7", "text": "#0F172A"},
+    "device": {"shape": "double_rect", "fill": "#F1F5F9", "stroke": "#334155", "text": "#0F172A"},
+    "sample": {"shape": "cylinder", "fill": "#FEF9C3", "stroke": "#B45309", "text": "#0F172A"},
+    "method": {"shape": "rounded_rect", "fill": "#E0F2FE", "stroke": "#0072B2", "text": "#0F172A"},
+    "process": {"shape": "rounded_rect", "fill": "#F0FDF4", "stroke": "#009E73", "text": "#0F172A"},
+    "metric": {"shape": "kpi_card", "fill": "#ECFDF5", "stroke": "#009E73", "text": "#065F46"},
+    "finding": {"shape": "double_rect", "fill": "#F5F3FF", "stroke": "#6D28D9", "text": "#4C1D95"},
+    "problem": {"shape": "rounded_rect", "fill": "#FFF7ED", "stroke": "#D55E00", "text": "#9A3412"},
+    "condition": {"shape": "pill", "fill": "#F1F5F9", "stroke": "#475569", "text": "#334155"},
+    "phenotype": {"shape": "double_rect", "fill": "#ECFDF5", "stroke": "#009E73", "text": "#065F46"},
+    "default": {"shape": "rounded_rect", "fill": "#F8FAFC", "stroke": "#475569", "text": "#0F172A"}
+  },
+  "relation_styles": {
+    "causal": {"stroke": "#0072B2", "marker_end": "arrow", "dasharray": "none", "width": 2.0, "label_hint": "Causal / Main Flow"},
+    "activates": {"stroke": "#0072B2", "marker_end": "arrow", "dasharray": "none", "width": 2.0, "label_hint": "Activation"},
+    "leads_to": {"stroke": "#009E73", "marker_end": "arrow", "dasharray": "none", "width": 2.0, "label_hint": "Outcome / Result"},
+    "transforms": {"stroke": "#0284C7", "marker_end": "arrow", "dasharray": "none", "width": 2.0, "label_hint": "Transformation"},
+    "converts": {"stroke": "#0284C7", "marker_end": "arrow", "dasharray": "none", "width": 2.0, "label_hint": "Conversion"},
+    "phosphorylates": {"stroke": "#6D28D9", "marker_end": "arrow", "dasharray": "none", "width": 2.0, "label_hint": "Phosphorylation (+P)"},
+    "translocates": {"stroke": "#009E73", "marker_end": "arrow", "dasharray": "7,3", "width": 1.9, "label_hint": "Translocation"},
+    "transcribes": {"stroke": "#7C3AED", "marker_end": "arrow", "dasharray": "none", "width": 2.0, "label_hint": "Transcription"},
+    "binds": {"stroke": "#334155", "marker_end": "circle", "dasharray": "none", "width": 1.9, "label_hint": "Binding / Interaction"},
+    "inhibits": {"stroke": "#D55E00", "marker_end": "tbar", "dasharray": "none", "width": 2.2, "label_hint": "Inhibition / Suppression"},
+    "suppresses": {"stroke": "#D55E00", "marker_end": "tbar", "dasharray": "none", "width": 2.2, "label_hint": "Suppression"},
+    "feedback_positive": {"stroke": "#009E73", "marker_end": "arrow", "dasharray": "6,3", "width": 1.8, "label_hint": "Positive Feedback"},
+    "feedback_negative": {"stroke": "#D55E00", "marker_end": "tbar", "dasharray": "6,3", "width": 2.0, "label_hint": "Negative Feedback"},
+    "energy": {"stroke": "#E69F00", "marker_end": "arrow", "dasharray": "none", "width": 2.1, "label_hint": "Energy / Stimulus"},
+    "signal": {"stroke": "#6D28D9", "marker_end": "open_arrow", "dasharray": "5,3", "width": 1.8, "label_hint": "Signal / Data"},
+    "indirect": {"stroke": "#475569", "marker_end": "open_arrow", "dasharray": "5,4", "width": 1.7, "label_hint": "Indirect / Multi-step"},
+    "compares": {"stroke": "#475569", "marker_end": "none", "dasharray": "3,3", "width": 1.6, "label_hint": "Comparison"},
+    "unconfirmed": {"stroke": "#64748B", "marker_end": "open_arrow", "dasharray": "3,3", "width": 1.6, "label_hint": "Unconfirmed / Gap [?]"}
+  }
+}

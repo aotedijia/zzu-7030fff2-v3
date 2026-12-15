@@ -1,0 +1,206 @@
+{
+  "schema_version": "1.0.0",
+  "case_id": "EXAMPLE-GA-001",
+  "diagram_type": "graphical_abstract",
+  "title": "Zwitterionic Hydrogel Coating Suppresses Membrane Biofouling (Illustrative Example Only)",
+  "subtitle": "Single-page Problem -> Method -> Core Results -> Conclusion summary (25 °C, 35 g/L NaCl, 24 h cross-flow, n = 4)",
+  "panel_label": "a",
+  "journal_preset": "elsevier_ga",
+  "layout": {
+    "mode": "four_stage",
+    "h_gap": 34,
+    "v_gap": 28,
+    "panel_width": 196,
+    "show_stage_arrows": true
+  },
+  "sources": [
+    {"id": "S1", "file": "sample_paper_summary.md", "notes": "Synthetic illustrative abstract"},
+    {"id": "S2", "file": "sample_results_data.csv", "notes": "Synthetic 24 h cross-flow metrics (n = 4)"}
+  ],
+  "panels": [
+    {
+      "id": "p_problem",
+      "role": "problem",
+      "title": "1. Problem",
+      "takeaway": "Rapid fouling decays flux",
+      "source_ref": {"file": "sample_paper_summary.md", "location": "Problem", "evidence": "PVDF membranes suffer rapid biofouling within 24 h"}
+    },
+    {
+      "id": "p_method",
+      "role": "method",
+      "title": "2. Method",
+      "takeaway": "Hydration shell blocks foulants",
+      "source_ref": {"file": "sample_paper_summary.md", "location": "Method", "evidence": "UV-grafted zwitterionic hydrogel nanolayer (~120 nm)"}
+    },
+    {
+      "id": "p_results",
+      "role": "results",
+      "title": "3. Core Results",
+      "takeaway": "91.8% fouling reduction (n=4)",
+      "source_ref": {"file": "sample_results_data.csv", "location": "rows 1-3", "evidence": "Bare PVDF 12.4%, PEG Brush 58.6%, Zwitter-Gel 91.8%"}
+    },
+    {
+      "id": "p_conclusion",
+      "role": "conclusion",
+      "title": "4. Conclusion",
+      "takeaway": "Valid at 25 °C, 35 g/L NaCl",
+      "source_ref": {"file": "sample_paper_summary.md", "location": "Conclusion", "evidence": "Suppresses early biofouling by 91.8% at 44.6 LMH"}
+    }
+  ],
+  "nodes": [
+    {
+      "id": "pvdf_base",
+      "panel": "p_problem",
+      "label": "Bare PVDF Membrane",
+      "sublabel": "35 g/L NaCl, 25 °C",
+      "entity_type": "material",
+      "rank": 0,
+      "source_ref": {"file": "sample_paper_summary.md", "location": "Problem", "evidence": "Conventional PVDF desalination membranes"}
+    },
+    {
+      "id": "biofilm",
+      "panel": "p_problem",
+      "label": "Protein & Biofilm Layer",
+      "sublabel": "Severe flux drop (<24 h)",
+      "entity_type": "problem",
+      "rank": 1,
+      "source_ref": {"file": "sample_paper_summary.md", "location": "Problem", "evidence": "rapid biofouling causing severe permeate flux decay"}
+    },
+    {
+      "id": "uv_graft",
+      "panel": "p_method",
+      "label": "UV-Grafted Zwitter-Gel",
+      "sublabel": "~120 nm hydrogel coating",
+      "entity_type": "method",
+      "rank": 0,
+      "source_ref": {"file": "sample_paper_summary.md", "location": "Method", "evidence": "UV-grafted zwitterionic hydrogel nanolayer (~120 nm)"}
+    },
+    {
+      "id": "hydration",
+      "panel": "p_method",
+      "label": "Bound Hydration Shell",
+      "sublabel": "Steric & osmotic barrier",
+      "entity_type": "molecule",
+      "rank": 1,
+      "source_ref": {"file": "sample_paper_summary.md", "location": "Method", "evidence": "tightly bound hydration shell repels protein adsorption"}
+    },
+    {
+      "id": "kpi_flux",
+      "panel": "p_results",
+      "label": "44.6 LMH Flux",
+      "sublabel": "2.45x vs Bare PVDF",
+      "entity_type": "metric",
+      "badge": "n=4",
+      "rank": 0,
+      "source_ref": {"file": "sample_results_data.csv", "location": "row 3", "evidence": "Zwitter-Gel 44.6 LMH vs Bare PVDF 18.2 LMH"}
+    },
+    {
+      "id": "claim_box",
+      "panel": "p_conclusion",
+      "label": "High Anti-Fouling Flux",
+      "sublabel": "91.8 ± 1.9% fouling cut",
+      "entity_type": "finding",
+      "rank": 0,
+      "source_ref": {"file": "sample_paper_summary.md", "location": "Conclusion", "evidence": "91.8% fouling reduction while maintaining 44.6 LMH"}
+    },
+    {
+      "id": "scope_cond",
+      "panel": "p_conclusion",
+      "label": "Tested Scope",
+      "sublabel": "24 h benchtop; 6-mo Cl2 untested",
+      "entity_type": "condition",
+      "rank": 1,
+      "source_ref": {"file": "sample_paper_summary.md", "location": "Caveat", "evidence": "Long-term 6-month chlorinated backwash stability not tested"}
+    }
+  ],
+  "edges": [
+    {
+      "id": "e1",
+      "source": "pvdf_base",
+      "target": "biofilm",
+      "relation_type": "causal",
+      "label": "adsorption",
+      "source_ref": {"file": "sample_paper_summary.md", "location": "Problem", "evidence": "PVDF suffers rapid biofouling"}
+    },
+    {
+      "id": "e2",
+      "source": "uv_graft",
+      "target": "hydration",
+      "relation_type": "transforms",
+      "label": "hydrates",
+      "source_ref": {"file": "sample_paper_summary.md", "location": "Method", "evidence": "Zwitter-Gel forms bound hydration shell"}
+    },
+    {
+      "id": "e3",
+      "source": "hydration",
+      "target": "biofilm",
+      "relation_type": "inhibits",
+      "source_port": "left",
+      "target_port": "right",
+      "label": "repels",
+      "source_ref": {"file": "sample_paper_summary.md", "location": "Method", "evidence": "hydration shell repels protein & bacterial attachment"}
+    },
+    {
+      "id": "e4",
+      "source": "hydration",
+      "target": "kpi_flux",
+      "relation_type": "leads_to",
+      "source_port": "right",
+      "target_port": "left",
+      "label": "sustains",
+      "source_ref": {"file": "sample_paper_summary.md", "location": "Core Results", "evidence": "Zwitter-Gel achieves 44.6 LMH flux"}
+    },
+    {
+      "id": "e5",
+      "source": "kpi_flux",
+      "target": "claim_box",
+      "relation_type": "leads_to",
+      "source_port": "right",
+      "target_port": "left",
+      "label": "supports",
+      "source_ref": {"file": "sample_paper_summary.md", "location": "Conclusion", "evidence": "Quantitative flux & fouling data support main claim"}
+    }
+  ],
+  "embedded_bars": [
+    {
+      "id": "fouling_bars",
+      "panel": "p_results",
+      "title": "Fouling Reduction (%)",
+      "unit": "%",
+      "max_value": 100.0,
+      "items": [
+        {"label": "Bare PVDF", "value": 12.4, "error": 2.1, "color": "#64748B"},
+        {"label": "PEG Brush", "value": 58.6, "error": 3.4, "color": "#0072B2"},
+        {"label": "Zwitter-Gel", "value": 91.8, "error": 1.9, "color": "#009E73"}
+      ],
+      "source_ref": {"file": "sample_results_data.csv", "location": "fouling_reduction_pct", "evidence": "12.4±2.1, 58.6±3.4, 91.8±1.9%"}
+    }
+  ],
+  "scale_bar": {
+    "label": "10 µm (SEM ref)",
+    "width_px": 74,
+    "source_ref": {"file": "sample_paper_summary.md", "location": "Method", "evidence": "scale reference 10 um SEM cross-section"}
+  },
+  "legend": [
+    {"kind": "edge", "label": "Causal / Main Flow", "relation_type": "causal"},
+    {"kind": "edge", "label": "Inhibition / Repulsion", "relation_type": "inhibits"},
+    {"kind": "edge", "label": "Verified Outcome", "relation_type": "leads_to"},
+    {"kind": "series", "label": "Bare PVDF", "color": "#64748B"},
+    {"kind": "series", "label": "PEG Brush", "color": "#0072B2"},
+    {"kind": "series", "label": "Zwitter-Gel", "color": "#009E73"}
+  ],
+  "annotations": [
+    {
+      "id": "ann_1",
+      "text": "Illustrative Example Only (not a formal benchmark case). Error bars: mean ± SD (n = 4). Caveat: 6-month chlorinated backwash stability unstated in source.",
+      "source_ref": {"file": "sample_paper_summary.md", "location": "Core Results & Caveat", "evidence": "n=4 coupons; 6-month stability not tested"}
+    }
+  ],
+  "uncertainties": [
+    {
+      "element_id": "scope_cond",
+      "severity": "info",
+      "reason": "Long-term 6-month chlorinated backwash durability was not reported in sample_paper_summary.md; noted explicitly as a scope caveat."
+    }
+  ]
+}

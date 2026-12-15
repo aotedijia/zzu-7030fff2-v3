@@ -1,0 +1,78 @@
+{
+  "schema_version": "1.0.0",
+  "case_id": "<COPY_EXACT_CASE_ID_FROM_CASE_JSON>",
+  "diagram_type": "graphical_abstract",
+  "title": "<Concise Graphical Abstract Headline>",
+  "subtitle": "<Scope & experimental condition summary from primary source>",
+  "panel_label": "",
+  "journal_preset": "elsevier_ga",
+  "layout": {
+    "mode": "four_stage",
+    "h_gap": 34,
+    "v_gap": 24,
+    "show_stage_arrows": true
+  },
+  "sources": [
+    {"id": "S1", "file": "/input/<primary_source>", "notes": "<Paper / dataset / record>"}
+  ],
+  "panels": [
+    {
+      "id": "p_problem",
+      "role": "problem",
+      "title": "1. Research Problem",
+      "takeaway": "<One-line bottleneck from source>",
+      "source_ref": {"file": "<src>", "location": "<sec>", "evidence": "<quote>"}
+    },
+    {
+      "id": "p_method",
+      "role": "method",
+      "title": "2. Method / Mechanism",
+      "takeaway": "<Core intervention or pathway>",
+      "source_ref": {"file": "<src>", "location": "<sec>", "evidence": "<quote>"}
+    },
+    {
+      "id": "p_results",
+      "role": "results",
+      "title": "3. Core Results",
+      "takeaway": "<Primary quantitative outcome>",
+      "source_ref": {"file": "<src>", "location": "<sec>", "evidence": "<quote>"}
+    },
+    {
+      "id": "p_conclusion",
+      "role": "conclusion",
+      "title": "4. Conclusion & Scope",
+      "takeaway": "<Claim + validity condition>",
+      "source_ref": {"file": "<src>", "location": "<sec>", "evidence": "<quote>"}
+    }
+  ],
+  "nodes": [
+    {
+      "id": "n1",
+      "panel": "p_problem",
+      "label": "<Entity / Bottleneck>",
+      "sublabel": "<Exact condition/unit>",
+      "entity_type": "problem",
+      "rank": 0,
+      "source_ref": {"file": "<src>", "location": "<sec>", "evidence": "<quote>"}
+    }
+  ],
+  "edges": [
+    {
+      "id": "e1",
+      "source": "n1",
+      "target": "n2",
+      "relation_type": "causal",
+      "label": "<Mechanism / Condition>",
+      "source_ref": {"file": "<src>", "location": "<sec>", "evidence": "<quote>"}
+    }
+  ],
+  "embedded_bars": [],
+  "scale_bar": null,
+  "insets": [],
+  "legend": [
+    {"kind": "edge", "label": "Causal / Main Flow", "relation_type": "causal"},
+    {"kind": "edge", "label": "Inhibition / Suppression", "relation_type": "inhibits"}
+  ],
+  "annotations": [],
+  "uncertainties": []
+}

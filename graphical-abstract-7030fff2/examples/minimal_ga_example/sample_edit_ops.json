@@ -1,0 +1,22 @@
+{
+  "operations": [
+    {
+      "op": "update_text",
+      "target_id": "edge-e3",
+      "new_text": "steric repulsion",
+      "reason": "Refine inhibition edge label via layer-edge-labels fallback"
+    },
+    {
+      "op": "update_scale_bar",
+      "new_label": "5 µm (cryo-SEM)",
+      "reason": "Update calibrated scale bar label from revised source"
+    },
+    {
+      "op": "sync_legend",
+      "items": [
+        {"match_label": "Inhibition / Repulsion", "new_label": "Biofouling Repulsion"}
+      ],
+      "reason": "Keep legend wording aligned with revised mechanism arrow"
+    }
+  ]
+}

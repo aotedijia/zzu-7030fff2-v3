@@ -1,0 +1,11 @@
+{
+  "chart_type": "bar",
+  "title": "Permeate Flux Comparison (24 h Cross-Flow, n = 4)",
+  "x_col": "group",
+  "y_col": "flux_lmh",
+  "x_label": "Membrane Surface",
+  "y_label": "Permeate Flux (LMH)",
+  "panel_label": "b",
+  "width_mm": 89.0,
+  "height_mm": 68.0
+}
